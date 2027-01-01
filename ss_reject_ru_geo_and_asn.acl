@@ -1,4 +1,4 @@
-# UPDATED:202612311256
+# UPDATED:202701011329
 [proxy_all]
 [outbound_block_list]
 2.16.20.0/23
